@@ -24,7 +24,7 @@ It starts creating a repository to have all project files, including code, docum
 ## GitHub flow
 
 <p align="center">
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fbuild5nines.com%2Fintroduction-to-git-version-control-workflow%2F&psig=AOvVaw2VElZjBme02m6NeaGTr5yj&ust=1678994888986000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCIinkMHV3v0CFQAAAAAdAAAAABAf"
+<img src="https://github.com/SudarshanSridhar/FSE-S23/blob/master/Simple-Aged-Cache/GitHubFlow.jpg"
      alt="GitHub Flow"
      width="10%" height="10%" />
 </p>
