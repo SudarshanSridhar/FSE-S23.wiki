@@ -23,12 +23,6 @@ It starts creating a repository to have all project files, including code, docum
 
 ## GitHub flow
 
-<p align="center">
-<img src="https://github.com/SudarshanSridhar/FSE-S23/blob/master/Simple-Aged-Cache/GitHubFlow.jpg"
-     alt="GitHub Flow"
-     width="10%" height="10%" />
-</p>
-
 ![GitHub Flow](https://github.com/SudarshanSridhar/FSE-S23/blob/master/Simple-Aged-Cache/GitHubFlow.jpg)
 
 The image above shows/describes how git version controlling works in simple terms. The main/master branch is the one that contains the core features of the product/app. Whenever there is a new feature to be added or some changes to be made in the logic, we checkout a branch from the main/master branch, and do the necessary changes in that branch. Once the changes are done, we run the tests on it to be sure it doesn't break any existing features and create a pull request to be reviewed by the peers and merged into the main/master branch. 
