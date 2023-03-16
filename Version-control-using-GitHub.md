@@ -21,8 +21,7 @@ GitHub makes it easy to work in teams and collaborate on code, puts everything i
 ## Committing, pulling/pushing changes
 It starts creating a repository to have all project files, including code, documentation, and other resources all in one place. GitHub is an easy way to isolate changes that are to be pushed into testing, production and local changes to be made. When we make changes to these files, it helps in tracking the changes and creating a history of all modifications. Pushing changes into GitHub makes it available for all the team members to have the latest version of the code base.
 
-## GitHub flow
-
+##
 ![GitHub Flow](https://github.com/SudarshanSridhar/FSE-S23/blob/master/Simple-Aged-Cache/GitHubFlow.jpg)
 
 The image above shows/describes how git version controlling works in simple terms. The main/master branch is the one that contains the core features of the product/app. Whenever there is a new feature to be added or some changes to be made in the logic, we checkout a branch from the main/master branch, and do the necessary changes in that branch. Once the changes are done, we run the tests on it to be sure it doesn't break any existing features and create a pull request to be reviewed by the peers and merged into the main/master branch. 
