@@ -32,5 +32,5 @@ It starts creating a repository to have all project files, including code, docum
 The image above shows/describes how git version controlling works in simple terms. The main/master branch is the one that contains the core features of the product/app. Whenever there is a new feature to be added or some changes to be made in the logic, we checkout a branch from the main/master branch, and do the necessary changes in that branch. Once the changes are done, we run the tests on it to be sure it doesn't break any existing features and create a pull request to be reviewed by the peers and merged into the main/master branch. 
 
 ## References
-[1] (https://ourcodingclub.github.io/tutorials/git/) <br>
-[2] (https://gist.github.com/nzakas/7633640) <br>
+[1] https://ourcodingclub.github.io/tutorials/git/ <br>
+[2] https://gist.github.com/nzakas/7633640 <br>
