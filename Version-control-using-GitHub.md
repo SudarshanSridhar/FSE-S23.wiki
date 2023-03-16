@@ -10,7 +10,7 @@ GitHub as a tool in Software Engineering provides a powerful version control sys
 GitHub is built on top of Git, a popular version control system that allows developers to track changes to code over time. GitHub provides an easy-to-use interface for working with Git, making it accessible to developers of all levels.
 
 ## Branching and Merging
-GitHub serves as an important data abstraction method by allowing developers to create branches, and modify branches of code independently from the main branch without 
+GitHub serves as an important data abstraction method by allowing developers to create, and modify branches of code independently from the main branch without modifying the main repo until the changes are reviewed and merged.
 
 ## History and Versioning
 It provides a detailed history of changes to the codebase, with commit changes, time, and details of commits. It helps in reverting back to earlier versions whenever needed. 
